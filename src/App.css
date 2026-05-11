@@ -1,0 +1,4 @@
+/* App-level overrides (layout composition lives in component modules) */
+main {
+  flex: 1;
+}
