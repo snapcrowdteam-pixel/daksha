@@ -2,8 +2,14 @@
   "hash": "ca694e8e",
   "configHash": "c7b6590b",
   "lockfileHash": "54759c9e",
-  "browserHash": "92354bf7",
+  "browserHash": "458e3444",
   "optimized": {
+    "@supabase/supabase-js": {
+      "src": "../../node_modules/@supabase/supabase-js/dist/index.mjs",
+      "file": "@supabase_supabase-js.js",
+      "fileHash": "64c1f814",
+      "needsInterop": false
+    },
     "react-dom/client": {
       "src": "../../node_modules/react-dom/client.js",
       "file": "react-dom_client.js",
